@@ -1,0 +1,13 @@
+{
+  "packName": "Starter Beats",
+  "creatorName": "Portveyn Producer (prod. H3 Music)",
+  "creatorContact": "https://h3music.com/contact/",
+  "packLicense": "CC BY 4.0 + No Content ID",
+  "packContents": {
+    "BEAT - We Thought (BPM 142, A Flat Minor)": "here/wethought.mp3",
+    "BEAT - 8 Bit (BPM 130, F Major)": "here/8Bit.mp3",
+    "BEAT - Crazy (BPM 114, G Minor)": "here/Crazy.mp3",
+    "BEAT - RACECAR (BPM 102, F Lydian)": "here/RACECAR.mp3",
+    "BEAT - Buran (BPM 200, C Phrygian)": "here/Buran.mp3",
+  }
+}
