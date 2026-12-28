@@ -1,0 +1,17 @@
+{
+  "packName": "Starter Effects",
+  "creatorName": "Portveyn Producer",
+  "packLicense": "CC 0",
+  "packContents": {
+    "FX - Attention! Attention! (eight-molecules)": "here/attention.mp3",
+    "FX - Call Cannot Be Completed As Dialed (Beetlemuse)": "here/callcant.wav",
+    "FX - Oh Yeah! (metrostock99)": "here/ohyeah.wav",
+    "FX - Oh No! (Bluey1234)": "here/ohno.mp3",
+    "FX - Phone Notification (PearceWilsonKing)": "here/notif.mp3",
+    "FX - Outgoing Call (cmcdowell1)": "here/outgoingcall.mp3",
+    "FX - Censor Beep (bthv)": "here/censor.mp3",
+    "FX - Camera Shutter (Kodack)": "here/shutter.wav",
+    "FX - Glass Break (ElevatorFan2020)": "here/glass.mp3",
+    "FX - Bottle Clink (schoman3)": "here/clink.mp3",
+  }
+}
